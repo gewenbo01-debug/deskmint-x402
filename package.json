@@ -1,0 +1,30 @@
+{
+  "name": "deskmint-x402",
+  "version": "1.0.0",
+  "description": "Zero-SaaS Helpdesk & AI Support Cost Auditor, Zendesk/Intercom-to-CeDesk Migration Planner & HMAC user_hash Guard via x402 ($0.01 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "deskmint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "zendesk-alternative",
+    "intercom-alternative",
+    "cedesk",
+    "self-hosted-helpdesk",
+    "finops",
+    "ai-support-cost",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/deskmint-x402",
+  "description": "Helpdesk seat/AI fee auditor, Zendesk/Intercom-to-CeDesk migration planner & HMAC guard.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/deskmint-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://deskmint.psyverse.fun/mcp"
+    }
+  ]
+}
