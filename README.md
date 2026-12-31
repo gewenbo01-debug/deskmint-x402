@@ -1,4 +1,6 @@
 # DeskMint x402
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-deskmint-x402-055bcbab/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-deskmint-x402-055bcbab)
+
 
 Zero-SaaS Helpdesk & AI Support Cost Auditor, Zendesk/Intercom-to-CeDesk Migration Planner & HMAC `user_hash` Guard via x402 (`$0.01` Base USDC), Streamable HTTP MCP & CLI.
 
