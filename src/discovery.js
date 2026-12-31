@@ -314,7 +314,7 @@ export function buildLlmsTxt(baseUrl = CANONICAL_URL) {
 - Streamable HTTP MCP: ${baseUrl}/mcp
 - Free Sample Audit: ${baseUrl}/api/sample/audit
 - Free Sample TCO: ${baseUrl}/api/sample/tco
-- Self-Hosted $19 Kit / All-125-Kit ($59): ${HUB_URL}
+- Self-Hosted $19 Kit / All-126-Kit ($59): ${HUB_URL}
 - Settlement Portal: ${PAYMENT_PORTAL}
 
 ## Guides
