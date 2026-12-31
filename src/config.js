@@ -139,7 +139,7 @@ export const DESKMINT_GUIDES = [
       },
       {
         q: "How much is the self-hosted DeskMint Migration Kit?",
-        a: "A one-time $19 USDC/USDT or PayPal payment unlocks all 8 MIT source files permanently, or unlock All 121 Kits for $59.",
+        a: "A one-time $19 USDC/USDT or PayPal payment unlocks all 8 MIT source files permanently, or unlock All 125 Kits for $59.",
       },
     ],
   },
